@@ -384,8 +384,8 @@
       },
       "YamlDotNet": {
         "type": "Transitive",
-        "resolved": "15.3.0",
-        "contentHash": "F93japYa9YrJ59AZGhgdaUGHN7ITJ55FBBg/D/8C0BDgahv/rQD6MOSwHxOJJpon1kYyslVbeBrQ2wcJhox01w=="
+        "resolved": "18.1.2",
+        "contentHash": "tICOyA2dfHxfaz1zYUQuos988sMUk/EMjmZ+BR97Y0I6vdjwSdAsIiZM5ev8abxYc+8Sbej1mYCYT2J3sjJ98w=="
       },
       "sierrasam.core": {
         "type": "Project",
@@ -394,7 +394,7 @@
           "Spectre.Console.Json": "[0.49.1, )",
           "System.Data.Odbc": "[8.0.0, )",
           "System.IO.Abstractions": "[21.0.26, )",
-          "YamlDotNet": "[15.3.0, )"
+          "YamlDotNet": "[18.1.2, )"
         }
       },
       "sierrasam.database": {
